@@ -1,0 +1,20 @@
+{
+    "mobile_device_token": {
+        "column": {
+            "entity_id": true,
+            "customer_id": true,
+            "token": true,
+            "platform": true,
+            "created_at": true,
+            "updated_at": true
+        },
+        "index": {
+            "MOBILE_DEVICE_TOKEN_CUSTOMER_ID": true
+        },
+        "constraint": {
+            "PRIMARY": true,
+            "MOBILE_DEVICE_TOKEN_TOKEN": true,
+            "MOBILE_DEVICE_TOKEN_CUSTOMER_ID_CUSTOMER_ENTITY_ENTITY_ID": true
+        }
+    }
+}

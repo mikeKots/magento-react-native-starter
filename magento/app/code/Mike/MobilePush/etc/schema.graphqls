@@ -1,0 +1,4 @@
+type Mutation {
+    registerDeviceToken(token: String!, platform: String!): Boolean @resolver(class: "Mike\\MobilePush\\Model\\Resolver\\RegisterDeviceToken") @doc(description: "Register or move an Expo push token for the logged-in customer.")
+    unregisterDeviceToken(token: String!): Boolean @resolver(class: "Mike\\MobilePush\\Model\\Resolver\\UnregisterDeviceToken") @doc(description: "Remove an Expo push token of the logged-in customer.")
+}
